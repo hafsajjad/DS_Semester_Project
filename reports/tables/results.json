@@ -1,0 +1,70 @@
+{
+  "shapes_match": true,
+  "n_sentinel": 55374,
+  "n_cols_missing": 70,
+  "n_dropped_missing": 17,
+  "n_dropped_redundant": 18,
+  "n_structural": 49,
+  "n_mar": 15,
+  "n_mcar": 6,
+  "clean_shape_train": [
+    215257,
+    89
+  ],
+  "split_rows": {
+    "train": 215257,
+    "validation": 46127,
+    "test": 46127
+  },
+  "imbalance": {
+    "n_repaid": 197880,
+    "n_default": 17377,
+    "default_rate": 0.08072675917624049,
+    "imbalance_ratio": 11.38746619094205,
+    "naive_accuracy": 0.9192732408237595
+  },
+  "n_engineered": 15,
+  "n_model_features": 188,
+  "input_column_groups": {
+    "amount": 4,
+    "numeric": 83,
+    "low_mode": 10,
+    "low_const": 3,
+    "high": 2
+  },
+  "output_blocks": {
+    "num": 120,
+    "cat_mode": 43,
+    "cat_missing": 15,
+    "amount": 6,
+    "high_card": 4
+  },
+  "ols": {
+    "pct_pred_below_0": 11.85639647061374,
+    "pct_pred_above_1": 0.0,
+    "min_pred": -0.56282361399696,
+    "max_pred": 0.3706981603028548,
+    "test_auc": 0.751617446559587,
+    "breusch_pagan_LM": 1882.2309802089055,
+    "breusch_pagan_p": 0.0,
+    "ols_slope_clean": -0.3835195209278541,
+    "ols_slope_outliers": -0.12666219009684693,
+    "ols_slope_change_%": 66.97373062252181,
+    "logit_slope_clean": -4.482081429442691,
+    "logit_slope_outliers": -4.481975320423042,
+    "logit_slope_change_%": 0.002367404995188124
+  },
+  "tuning": {
+    "C_l2": 0.25,
+    "C_l1": 0.01,
+    "depth": 6,
+    "l1_n_zeroed": 103,
+    "n_features": 188,
+    "l1_rule": "smallest C with val AUC >= best - 0.002"
+  },
+  "best_model": "LogReg Vanilla (no penalty, no weighting)",
+  "best_test_auc": 0.7544586946696032,
+  "best_cv_auc": 0.7500721734284534,
+  "best_thr": 0.1506640968536706,
+  "winning_logreg": "LogReg Vanilla (no penalty, no weighting)"
+}

@@ -1,0 +1,71 @@
+column,missing_%,type,default_rate_if_missing_%,default_rate_if_present_%,evidence,action
+COMMONAREA_MODE,69.88,Structural,8.54,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+COMMONAREA_AVG,69.88,Structural,8.54,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+COMMONAREA_MEDI,69.88,Structural,8.54,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+NONLIVINGAPARTMENTS_AVG,69.44,Structural,8.55,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+NONLIVINGAPARTMENTS_MODE,69.44,Structural,8.55,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+NONLIVINGAPARTMENTS_MEDI,69.44,Structural,8.55,6.99,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+FONDKAPREMONT_MODE,68.4,Structural,8.59,6.95,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+LIVINGAPARTMENTS_AVG,68.38,Structural,8.58,6.98,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+LIVINGAPARTMENTS_MEDI,68.38,Structural,8.58,6.98,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+LIVINGAPARTMENTS_MODE,68.38,Structural,8.58,6.98,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+FLOORSMIN_MODE,67.89,Structural,8.6,6.97,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+FLOORSMIN_MEDI,67.89,Structural,8.6,6.97,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+FLOORSMIN_AVG,67.89,Structural,8.6,6.97,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+YEARS_BUILD_MODE,66.51,Structural,8.65,6.93,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+YEARS_BUILD_MEDI,66.51,Structural,8.65,6.93,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+YEARS_BUILD_AVG,66.51,Structural,8.65,6.93,Building/property block not recorded for the dwelling (columns missing together),DROP (> 60% missing)
+OWN_CAR_AGE,66.02,Structural,8.51,7.22,Missing <=> FLAG_OWN_CAR == 'N' (client has no car),DROP (> 60% missing)
+LANDAREA_AVG,59.37,Structural,8.77,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+LANDAREA_MODE,59.37,Structural,8.77,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+LANDAREA_MEDI,59.37,Structural,8.77,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+BASEMENTAREA_MODE,58.5,Structural,8.86,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+BASEMENTAREA_MEDI,58.5,Structural,8.86,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+BASEMENTAREA_AVG,58.5,Structural,8.86,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+EXT_SOURCE_1,56.35,MAR,8.53,7.48,"Missingness depends on observed vars (chi2 p=0.0e+00, age p=0.0e+00)",Impute median + indicator
+NONLIVINGAREA_MEDI,55.15,Structural,8.99,6.95,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+NONLIVINGAREA_MODE,55.15,Structural,8.99,6.95,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+NONLIVINGAREA_AVG,55.15,Structural,8.99,6.95,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ELEVATORS_MEDI,53.27,Structural,9.04,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ELEVATORS_AVG,53.27,Structural,9.04,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ELEVATORS_MODE,53.27,Structural,9.04,6.97,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+WALLSMATERIAL_MODE,50.81,Structural,9.07,7.04,Building/property block not recorded for the dwelling (columns missing together),Impute mode/'Missing' + indicator
+APARTMENTS_MEDI,50.72,Structural,9.1,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+APARTMENTS_MODE,50.72,Structural,9.1,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+APARTMENTS_AVG,50.72,Structural,9.1,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ENTRANCES_MODE,50.32,Structural,9.13,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ENTRANCES_MEDI,50.32,Structural,9.13,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+ENTRANCES_AVG,50.32,Structural,9.13,7.01,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+LIVINGAREA_AVG,50.18,Structural,9.08,7.06,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+LIVINGAREA_MEDI,50.18,Structural,9.08,7.06,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+LIVINGAREA_MODE,50.18,Structural,9.08,7.06,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+HOUSETYPE_MODE,50.14,Structural,9.09,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute mode/'Missing' + indicator
+FLOORSMAX_MEDI,49.73,Structural,9.13,7.03,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+FLOORSMAX_AVG,49.73,Structural,9.13,7.03,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+FLOORSMAX_MODE,49.73,Structural,9.13,7.03,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+YEARS_BEGINEXPLUATATION_MODE,48.76,Structural,9.15,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+YEARS_BEGINEXPLUATATION_MEDI,48.76,Structural,9.15,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+YEARS_BEGINEXPLUATATION_AVG,48.76,Structural,9.15,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+TOTALAREA_MODE,48.25,Structural,9.17,7.05,Building/property block not recorded for the dwelling (columns missing together),Impute median + indicator
+EMERGENCYSTATE_MODE,47.4,Structural,9.2,7.06,Building/property block not recorded for the dwelling (columns missing together),Impute mode/'Missing' + indicator
+OCCUPATION_TYPE,31.3,MAR,6.5,8.79,"Missingness depends on observed vars (chi2 p=0.0e+00, age p=0.0e+00)",Impute mode/'Missing' + indicator
+EXT_SOURCE_3,19.91,MAR,9.35,7.75,"Missingness depends on observed vars (chi2 p=9.2e-62, age p=4.2e-104)",Impute median + indicator
+YEARS_EMPLOYED,17.94,Structural,5.39,8.66,Created from the 365243 sentinel: pensioners / unemployed,Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_MON,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_QRT,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_YEAR,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_DAY,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_HOUR,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+AMT_REQ_CREDIT_BUREAU_WEEK,13.56,MAR,10.41,7.71,"Missingness depends on observed vars (chi2 p=9.1e-43, age p=3.4e-103)",Impute median + indicator
+NAME_TYPE_SUITE,0.41,MAR,5.71,8.08,"Missingness depends on observed vars (chi2 p=7.0e-02, age p=2.9e-10)",Impute mode/'Missing' + indicator
+OBS_60_CNT_SOCIAL_CIRCLE,0.33,MAR,4.04,8.09,"Missingness depends on observed vars (chi2 p=1.1e-30, age p=5.0e-02)",Impute median + indicator
+DEF_60_CNT_SOCIAL_CIRCLE,0.33,MAR,4.04,8.09,"Missingness depends on observed vars (chi2 p=1.1e-30, age p=5.0e-02)",Impute median + indicator
+OBS_30_CNT_SOCIAL_CIRCLE,0.33,MAR,4.04,8.09,"Missingness depends on observed vars (chi2 p=1.1e-30, age p=5.0e-02)",Impute median + indicator
+DEF_30_CNT_SOCIAL_CIRCLE,0.33,MAR,4.04,8.09,"Missingness depends on observed vars (chi2 p=1.1e-30, age p=5.0e-02)",Impute median + indicator
+EXT_SOURCE_2,0.21,MCAR,6.78,8.08,"No dependence detected (chi2 p=0.14, age p=0.01)",Impute median + indicator
+AMT_GOODS_PRICE,0.09,MAR,9.38,8.07,"Missingness depends on observed vars (chi2 p=3.5e-03, age p=5.1e-08)",Impute median + indicator
+AMT_ANNUITY,0.0,MCAR,0.0,8.07,"No dependence detected (chi2 p=0.66, age p=0.20)",Impute median + indicator
+NAME_FAMILY_STATUS,0.0,MCAR,0.0,8.07,"No dependence detected (chi2 p=0.48, age p=0.25)",Impute mode/'Missing' + indicator
+CODE_GENDER,0.0,MCAR,0.0,8.07,"No dependence detected (chi2 p=0.99, age p=0.14)",Impute mode/'Missing' + indicator
+CNT_FAM_MEMBERS,0.0,MCAR,0.0,8.07,"No dependence detected (chi2 p=0.48, age p=0.25)",Impute median + indicator
+YEARS_LAST_PHONE_CHANGE,0.0,MCAR,0.0,8.07,"No dependence detected (chi2 p=1.00, age p=0.10)",Impute median + indicator

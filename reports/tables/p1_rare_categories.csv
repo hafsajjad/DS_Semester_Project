@@ -1,0 +1,9 @@
+column,level,count
+CODE_GENDER,XNA,4
+NAME_INCOME_TYPE,Unemployed,22
+NAME_INCOME_TYPE,Student,18
+NAME_INCOME_TYPE,Businessman,10
+NAME_INCOME_TYPE,Maternity leave,5
+NAME_FAMILY_STATUS,Unknown,2
+ORGANIZATION_TYPE,Trade: type 5,49
+ORGANIZATION_TYPE,Industry: type 8,24

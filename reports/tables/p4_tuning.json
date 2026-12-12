@@ -1,0 +1,8 @@
+{
+  "C_l2": 0.25,
+  "C_l1": 0.01,
+  "depth": 6,
+  "l1_n_zeroed": 103,
+  "n_features": 188,
+  "l1_rule": "smallest C with val AUC >= best - 0.002"
+}

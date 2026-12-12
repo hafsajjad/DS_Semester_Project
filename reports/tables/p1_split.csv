@@ -1,0 +1,4 @@
+split,rows,default_rate_%
+train,215257,8.073
+validation,46127,8.073
+test,46127,8.073

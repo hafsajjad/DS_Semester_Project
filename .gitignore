@@ -1,0 +1,11 @@
+# Raw CSVs, cleaned data and fitted models are NOT committed (see README for download steps).
+# Cleaned datasets (data/processed/) are submitted on GCR instead.
+data/
+models/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+.venv/
+venv/

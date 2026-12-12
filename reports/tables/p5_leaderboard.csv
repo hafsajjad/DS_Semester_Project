@@ -1,0 +1,8 @@
+Model,Configuration (algorithm / imbalance / regularization),CV ROC-AUC (mean ± std),Test ROC-AUC,P / R / F1 @0.50,Tuned thr,P / R / F1 @tuned,Log-Loss,Brier
+"LogReg Vanilla (no penalty, no weighting)","C=inf (pure MLE), class_weight=None",0.7501 ± 0.0065,0.7545,0.576 / 0.013 / 0.026,0.151,0.242 / 0.415 / 0.306,0.2472,0.068
+LogReg L2 Ridge (balanced),"L2, C=0.25, class_weight=balanced",0.7500 ± 0.0064,0.7544,0.163 / 0.688 / 0.263,0.659,0.234 / 0.429 / 0.303,0.5889,0.2016
+LogReg L2 + RandomUnderSampler,"L2, C=0.25, in-fold random under-sampling to 1:1",0.7492 ± 0.0062,0.7534,0.163 / 0.687 / 0.263,0.639,0.223 / 0.466 / 0.302,0.5906,0.2022
+LogReg L1 Lasso (balanced),"L1, C=0.01, saga, class_weight=balanced",0.7488 ± 0.0063,0.7531,0.162 / 0.686 / 0.262,0.631,0.218 / 0.469 / 0.298,0.5907,0.2022
+Random Forest (bagging),"300 trees, max_depth=14, leaf>=50, sqrt features, 30% bootstrap, balanced_subsample",0.7479 ± 0.0062,0.7546,0.191 / 0.573 / 0.287,0.565,0.231 / 0.452 / 0.305,0.5086,0.1656
+OLS Linear Regression (diagnostic),"OLS on 0/1 target, predictions clipped to [0,1] only for scoring",0.7479 ± 0.0064,0.7516,0.000 / 0.000 / 0.000,0.147,0.217 / 0.474 / 0.298,0.2672,0.069
+Decision Tree (depth-constrained),"max_depth=6, min_samples_leaf=100, class_weight=balanced",0.7228 ± 0.0055,0.7318,0.165 / 0.635 / 0.262,0.666,0.216 / 0.411 / 0.283,0.6017,0.207

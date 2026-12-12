@@ -1,0 +1,16 @@
+feature,univariate_AUC,default_%_Q1(low),default_%_Q5(high),missing_%,rationale
+EXT_SOURCE_MEAN,0.7149,18.57,2.51,0.06,Average of the three external credit scores (most predictive group).
+EXT_SOURCE_MIN,0.6889,17.06,3.06,0.06,Worst of the available external scores.
+CREDIT_GOODS_RATIO,0.5708,6.66,11.76,0.09,"Credit / goods price > 1 means the loan finances more than the goods (fees, insurance, cash)."
+EMPLOYED_AGE_RATIO,0.5692,10.82,5.73,17.94,Share of adult life spent in current job - job stability.
+EXT_SOURCE_STD,0.548,6.78,10.05,12.0,Disagreement between external scores.
+SOCIAL_DEFAULT_RATIO_30,0.5368,7.82,10.74,53.65,Share of the social circle that defaulted (DEF_30 / OBS_30).
+CREDIT_TERM,0.5315,6.43,8.06,0.0,Annuity / credit = repayment speed; inverse is the loan length in years.
+EXT_SOURCE_COUNT,0.5266,9.3,7.25,0.0,How many external scores exist (thin-file indicator).
+CONTACT_FLAGS_COUNT,0.5215,6.66,8.29,0.0,"Number of contact channels provided (phones, email)."
+ANNUITY_INCOME_RATIO,0.5213,7.11,8.61,0.0,Share of income spent on the yearly loan payment (debt-service ratio).
+INCOME_PER_PERSON,0.5185,8.94,7.57,0.0,Income divided by family size - disposable income per head.
+BUREAU_ENQUIRIES_TOTAL,0.515,7.32,8.29,13.56,Total credit-bureau enquiries across all windows - credit hunger.
+DOCUMENT_COUNT,0.5115,7.08,7.86,0.0,Number of documents provided (sum of FLAG_DOCUMENT_*).
+ANNUITY_PER_PERSON,0.5038,7.67,7.51,0.01,Yearly payment divided by family size.
+CREDIT_INCOME_RATIO,0.5,7.23,7.35,0.0,Loan size relative to yearly income - leverage / affordability.

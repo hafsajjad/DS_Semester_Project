@@ -1,0 +1,20 @@
+# Tested with Python 3.11 and 3.13 (any Python 3.11-3.13 works). Wheels exist for Windows, macOS and Linux.
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+joblib==1.6.0
+tabulate==0.10.0
+jupyter==1.1.1
+ipykernel==7.4.0
+nbformat==5.11.1
+nbconvert==7.18.0
+reportlab==5.0.1
+python-pptx==1.0.2
+streamlit==1.68.0
+lxml==6.2.1
